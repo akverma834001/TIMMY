@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Timmy — Personal console</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="shell">
+<aside class="rail">
+  <div class="brand"><div class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 12h26M20 12v21M11 19h5m8 0h5"/></svg></div><div><strong>Timmy</strong><small>Personal console</small></div></div>
+  <div class="rail-label">WORKSPACE</div>
+  <button class="nav active" id="workspace"><span>◫</span> Assistant</button>
+  <button class="nav" id="notes"><span>▤</span> Saved notes</button>
+  <button class="nav" id="commands"><span>⌘</span> Commands</button>
+  <div class="rail-bottom"><div class="rail-label">CONNECTION</div><div class="connection"><i></i> Local workspace</div><p>Runs on your computer</p></div>
+</aside>
+<main>
+<header><div><div class="eyebrow">PERSONAL OPERATIONS</div><h1>Assistant console</h1></div><div class="clock" id="clock"></div></header>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> TIMMY / VOICE INTERFACE</div><h2>Ready when you are.</h2><p>Speak a command, ask a question, or share a view.</p>
+  <div class="hero-actions"><button class="primary" id="talk">● &nbsp; Start listening</button><label class="toggle"><input type="checkbox" id="speak"> Speak replies</label></div></div>
+  <div class="orb" aria-hidden="true"><div class="orb-core"></div></div>
+</section>
+<div class="toolbar"><div><h3>Conversation</h3><p>Current session</p></div><button class="quiet" id="clear">Clear chat</button></div>
+<div id="messages" class="messages" role="log" aria-live="polite"><div class="bubble assistant"><div class="who">TIMMY</div><div>Hi, I’m Timmy. Try “system status” or “note buy coffee”. You can also switch to Local AI for offline chat.</div></div></div>
+<form id="chat"><textarea id="input" rows="2" placeholder="Ask Timmy or enter a command…" aria-label="Message Timmy" required maxlength="4000"></textarea>
+<div class="compose-bottom"><div class="tools"><select id="mode" aria-label="AI mode"><option value="offline">Offline commands</option><option value="local">Local AI</option><option value="online">Online AI</option></select><button type="button" class="quiet" id="screen">Share screen</button><button type="button" class="quiet" id="camera">Camera</button></div><button class="primary" type="submit">Send ↗</button></div></form>
+<div id="notice" role="status"></div>
+</main></div><script src="/app.js"></script>
+</body></html>
