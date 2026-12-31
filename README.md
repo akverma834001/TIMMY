@@ -2,6 +2,10 @@
 
 A local-first personal assistant with a desktop browser console, push-to-talk speech recognition, optional local and cloud language models, and permission-based screen and camera snapshots.
 
+## Hosted browser demo
+
+The Vercel version serves the same console design with browser-local time, date, help and notes. It never connects to a desktop service or requests camera or microphone permissions. Notes in the demo stay in that browser. To use desktop actions, voice, Ollama or online AI, follow the local setup below. The existing Python assistant remains unchanged.
+
 ## Start
 
 Install Python 3.11 or 3.12. From the extracted `timmy` folder:
